@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "665200527673",
+    "project_id": "khan-ff217",
+    "storage_bucket": "khan-ff217.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665200527673:android:89a818e68a9345b4c000e8",
+        "android_client_info": {
+          "package_name": "com.ktech.expensetracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "665200527673-0vtc11t8h3cdng19v7th2a8trt2uoh6f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV8j2GaQ1wg9zQ9llDhX4x0hPoML2HLCc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "665200527673-0vtc11t8h3cdng19v7th2a8trt2uoh6f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
